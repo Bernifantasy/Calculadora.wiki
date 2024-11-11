@@ -9,6 +9,9 @@ Guarda la variable nom i tipus calculadora i quan entres i surt es guarda al loc
 
 
 ## Calculadora Científica
+### Aqui tenim un menu navegable tambe, go back i go forward
+### Tenim la informacio del sistema
+### Tenim la calculadora cientifica tambe amb el limit de 5 digits amb unicament 2 operands i 1 operador
 
 
 
